@@ -1,0 +1,30 @@
+========================================
+  WEBSITE "NHÀ HÀNG MÓN NGHỆ" - HOÀN THIỆN
+========================================
+
+CÁCH XEM NHANH:
+  Nhấp đúp vào file index.html (cần có mạng Internet).
+
+CÁCH MỞ ĐỂ CHỈNH SỬA (khuyến nghị):
+  1. Mở VSCode -> File -> Open Folder -> chọn thư mục này (website-mon-nghe)
+  2. Cài extension "Live Server" (nếu chưa có)
+  3. Chuột phải index.html -> Open with Live Server
+
+CÁC TRANG:
+  index.html    - Trang chủ (Hero, món nổi bật)
+  menu.html     - Thực đơn (6 món, dạng thẻ)
+  about.html    - Giới thiệu
+  blog.html     - Tin tức (lấy dữ liệu từ API)
+  contact.html  - Liên hệ + form đặt bàn + bản đồ
+
+TÍNH NĂNG:
+  - Responsive (chạy tốt trên điện thoại/máy tính bảng/máy tính)
+  - Dark mode (nút mặt trăng trên thanh menu)
+  - Modal xem chi tiết món + Toast thông báo
+  - Hiệu ứng cuộn (AOS), smooth scroll, back-to-top
+  - SEO + favicon
+
+CÔNG NGHỆ: HTML5 + Bootstrap 5.3 + JavaScript thuần (không jQuery)
+
+LƯU Ý: Cần Internet vì Bootstrap/Icon/Font/AOS nhúng qua CDN.
+        Ảnh nằm trong assets/images/ nên hiển thị cả khi offline.
